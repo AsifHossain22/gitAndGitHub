@@ -2,6 +2,4 @@ Four - 4
 
 Four == 4
 
-Four == 4 
-
-Four == 4
+Four == 4 (চার)
